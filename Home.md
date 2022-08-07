@@ -1,6 +1,6 @@
 # Introduction
 
-**align-bone-with-mesh** is a Blender add-on to help with rigging an armature. It is intended to be used to speed up the following foolproof way to get bone joints to be where they need to be (in the middle of a loop):
+**Align Bone with Mesh** is a Blender add-on to help with rigging an armature. It is intended to be used to speed up the following foolproof way to get bone joints to be where they need to be (in the middle of a loop):
 
 1. Alt+Click on a loop on the body.
 2. Do a Cursor to Selected.
